@@ -1,0 +1,13 @@
+{
+  "schema_version": "memory-net/health/v1",
+  "node_id": "distiller",
+  "role": "distiller",
+  "status": "healthy",
+  "last_heartbeat_at": "2026-06-01T18:36:33Z",
+  "published_at": "2026-06-01T18:36:33Z",
+  "recent_errors": [],
+  "redaction_incidents": {
+    "blocked_reports": 0,
+    "scanner_hits": {}
+  }
+}
