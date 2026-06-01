@@ -1,0 +1,9 @@
+{
+  "leaf_refs": {
+    "origin/leaf/alice-claude-01": "a3eed0f5c430470a5456030b01665e05d0e422e5",
+    "origin/leaf/bob-claude-01": "e6f1d1b970fdc852093188fee7230eea22d8cff1",
+    "origin/leaf/carol-claude-01": "3759bee2b7e959488d0af36fe7547562e89c0c84"
+  },
+  "master_snapshot_sha": "7d92067a58cca9c8c9d9621b7b939f03b0112245",
+  "run_id": "20260601T184131Z-4485c66d"
+}
