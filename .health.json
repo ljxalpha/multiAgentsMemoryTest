@@ -3,8 +3,8 @@
   "node_id": "distiller",
   "role": "distiller",
   "status": "healthy",
-  "last_heartbeat_at": "2026-06-01T18:36:33Z",
-  "published_at": "2026-06-01T18:36:33Z",
+  "last_heartbeat_at": "2026-06-01T18:39:19Z",
+  "published_at": "2026-06-01T18:39:19Z",
   "recent_errors": [],
   "redaction_incidents": {
     "blocked_reports": 0,
