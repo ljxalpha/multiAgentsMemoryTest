@@ -1,20 +1,20 @@
 {
   "citation_backrefs": {
     "leaf-alice-claude-01-mem-369d9dbd664e8227@0d95e525": [
-      "distill-20260601T184131Z-4485c66d-001"
+      "distill-20260602T152220Z-75902d49-001"
     ],
     "leaf-bob-claude-01-mem-f22e593735c743ca@151c9bd8": [
-      "distill-20260601T184131Z-4485c66d-001"
+      "distill-20260602T152220Z-75902d49-001"
     ],
     "leaf-carol-claude-01-mem-ce5037437c01b725@9c47fa8f": [
-      "distill-20260601T184131Z-4485c66d-001"
+      "distill-20260602T152220Z-75902d49-001"
     ]
   },
   "compatible_leaf_range": ">=0.1.0,<0.2.0",
-  "last_run_id": "20260601T184131Z-4485c66d",
-  "master_snapshot_sha": "7d92067a58cca9c8c9d9621b7b939f03b0112245",
+  "last_run_id": "20260602T152220Z-75902d49",
+  "master_snapshot_sha": "d6d889190eff2dfc79e92ec645dfdd9dd6be64fd",
   "products_active": {
-    "distill-20260601T184131Z-4485c66d-001": {
+    "distill-20260602T152220Z-75902d49-001": {
       "canonical_topic_key": "common-knowledge",
       "category": "common_knowledge",
       "citations": [
@@ -24,7 +24,7 @@
       ],
       "confidence": "unknown",
       "conflicts_count": 0,
-      "content_hash": "5acbe7f2b2d62143",
+      "content_hash": "e5becbb176edb082",
       "contributors": [
         "alice-claude-01",
         "bob-claude-01",
@@ -32,18 +32,51 @@
       ],
       "evidence_hash": "8f519c9e",
       "relative_path": "team/common_knowledge/common-knowledge-8f519c9e.md",
-      "run_id": "20260601T184131Z-4485c66d",
-      "snapshot_ref": "distill_runs/20260601T184131Z-4485c66d/snapshot.json",
+      "run_id": "20260602T152220Z-75902d49",
+      "snapshot_ref": "distill_runs/20260602T152220Z-75902d49/snapshot.json",
       "topic_id": "topic-v1-common-knowledge",
       "topic_key": "common-knowledge"
     }
   },
-  "products_tombstones": {},
+  "products_tombstones": {
+    "distill-20260601T184131Z-4485c66d-001": {
+      "cited_memories": [
+        "leaf-alice-claude-01-mem-369d9dbd664e8227@0d95e525",
+        "leaf-bob-claude-01-mem-f22e593735c743ca@151c9bd8",
+        "leaf-carol-claude-01-mem-ce5037437c01b725@9c47fa8f"
+      ],
+      "contributors": [
+        "alice-claude-01",
+        "bob-claude-01",
+        "carol-claude-01"
+      ],
+      "deleted_at": "2026-06-02T15:22:20Z",
+      "last_category": "common_knowledge",
+      "last_relative_path": "team/common_knowledge/common-knowledge-8f519c9e.md",
+      "last_topic_id": "topic-v1-common-knowledge",
+      "snapshot_ref": "distill_runs/20260601T184131Z-4485c66d/snapshot.json"
+    }
+  },
   "schema_version": "memory-net/master-manifest/v1",
   "subject_index": {
     "alice-claude-01": {
       "active_memory_refs": {
         "leaf-alice-claude-01-mem-369d9dbd664e8227@0d95e525": [
+          "distill-20260602T152220Z-75902d49-001"
+        ],
+        "leaf-bob-claude-01-mem-f22e593735c743ca@151c9bd8": [
+          "distill-20260602T152220Z-75902d49-001"
+        ],
+        "leaf-carol-claude-01-mem-ce5037437c01b725@9c47fa8f": [
+          "distill-20260602T152220Z-75902d49-001"
+        ]
+      },
+      "active_products": [
+        "distill-20260602T152220Z-75902d49-001"
+      ],
+      "last_contribution_at": "20260602T152220Z-75902d49",
+      "tombstoned_memory_refs": {
+        "leaf-alice-claude-01-mem-369d9dbd664e8227@0d95e525": [
           "distill-20260601T184131Z-4485c66d-001"
         ],
         "leaf-bob-claude-01-mem-f22e593735c743ca@151c9bd8": [
@@ -53,34 +86,27 @@
           "distill-20260601T184131Z-4485c66d-001"
         ]
       },
-      "active_products": [
+      "tombstoned_products": [
         "distill-20260601T184131Z-4485c66d-001"
-      ],
-      "last_contribution_at": "20260601T184131Z-4485c66d",
-      "tombstoned_memory_refs": {},
-      "tombstoned_products": []
+      ]
     },
     "bob-claude-01": {
       "active_memory_refs": {
         "leaf-alice-claude-01-mem-369d9dbd664e8227@0d95e525": [
-          "distill-20260601T184131Z-4485c66d-001"
+          "distill-20260602T152220Z-75902d49-001"
         ],
         "leaf-bob-claude-01-mem-f22e593735c743ca@151c9bd8": [
-          "distill-20260601T184131Z-4485c66d-001"
+          "distill-20260602T152220Z-75902d49-001"
         ],
         "leaf-carol-claude-01-mem-ce5037437c01b725@9c47fa8f": [
-          "distill-20260601T184131Z-4485c66d-001"
+          "distill-20260602T152220Z-75902d49-001"
         ]
       },
       "active_products": [
-        "distill-20260601T184131Z-4485c66d-001"
+        "distill-20260602T152220Z-75902d49-001"
       ],
-      "last_contribution_at": "20260601T184131Z-4485c66d",
-      "tombstoned_memory_refs": {},
-      "tombstoned_products": []
-    },
-    "carol-claude-01": {
-      "active_memory_refs": {
+      "last_contribution_at": "20260602T152220Z-75902d49",
+      "tombstoned_memory_refs": {
         "leaf-alice-claude-01-mem-369d9dbd664e8227@0d95e525": [
           "distill-20260601T184131Z-4485c66d-001"
         ],
@@ -91,15 +117,43 @@
           "distill-20260601T184131Z-4485c66d-001"
         ]
       },
-      "active_products": [
+      "tombstoned_products": [
         "distill-20260601T184131Z-4485c66d-001"
+      ]
+    },
+    "carol-claude-01": {
+      "active_memory_refs": {
+        "leaf-alice-claude-01-mem-369d9dbd664e8227@0d95e525": [
+          "distill-20260602T152220Z-75902d49-001"
+        ],
+        "leaf-bob-claude-01-mem-f22e593735c743ca@151c9bd8": [
+          "distill-20260602T152220Z-75902d49-001"
+        ],
+        "leaf-carol-claude-01-mem-ce5037437c01b725@9c47fa8f": [
+          "distill-20260602T152220Z-75902d49-001"
+        ]
+      },
+      "active_products": [
+        "distill-20260602T152220Z-75902d49-001"
       ],
-      "last_contribution_at": "20260601T184131Z-4485c66d",
-      "tombstoned_memory_refs": {},
-      "tombstoned_products": []
+      "last_contribution_at": "20260602T152220Z-75902d49",
+      "tombstoned_memory_refs": {
+        "leaf-alice-claude-01-mem-369d9dbd664e8227@0d95e525": [
+          "distill-20260601T184131Z-4485c66d-001"
+        ],
+        "leaf-bob-claude-01-mem-f22e593735c743ca@151c9bd8": [
+          "distill-20260601T184131Z-4485c66d-001"
+        ],
+        "leaf-carol-claude-01-mem-ce5037437c01b725@9c47fa8f": [
+          "distill-20260601T184131Z-4485c66d-001"
+        ]
+      },
+      "tombstoned_products": [
+        "distill-20260601T184131Z-4485c66d-001"
+      ]
     }
   },
   "topic_migrations": {},
   "topic_normalization_version": 1,
-  "updated_at": "2026-06-01T18:41:31Z"
+  "updated_at": "2026-06-02T15:22:20Z"
 }

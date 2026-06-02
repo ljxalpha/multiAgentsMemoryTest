@@ -2,11 +2,11 @@
   "id_collisions": 0,
   "incompatible_leaves": 0,
   "input_records": 3,
-  "last_distill_at": "2026-06-01T18:41:31Z",
-  "last_heartbeat_at": "2026-06-01T18:41:31Z",
+  "last_distill_at": "2026-06-02T15:22:20Z",
+  "last_heartbeat_at": "2026-06-02T15:22:20Z",
   "node_id": "distiller",
   "products": 1,
-  "published_at": "2026-06-01T18:41:31Z",
+  "published_at": "2026-06-02T15:22:20Z",
   "quarantined_records": 0,
   "recent_errors": [],
   "redaction_incidents": {
@@ -14,7 +14,7 @@
     "scanner_hits": {}
   },
   "role": "distiller",
-  "run_id": "20260601T184131Z-4485c66d",
+  "run_id": "20260602T152220Z-75902d49",
   "schema_version": "memory-net/health/v1",
   "status": "healthy"
 }
